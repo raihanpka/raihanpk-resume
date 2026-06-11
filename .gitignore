@@ -1,0 +1,24 @@
+# LaTeX build artifacts and other files to ignore
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+/references
+
+# macOS & system files
+.omo
+*.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Output PDFs (uncomment to ignore)
+*.pdf

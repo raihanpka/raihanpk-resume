@@ -1,0 +1,81 @@
+%-------------------------
+% Resume in Latex
+% Author : Raihan Putra Kirana
+% Version: Full CV
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[a4paper, margin=0.35in]{geometry}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+    pdfauthor={Raihan Putra Kirana},
+    pdftitle={Raihan Putra Kirana - Full CV},
+    pdfsubject={Resume / Curriculum Vitae},
+    pdfkeywords={software engineer, AI engineer, full stack, machine learning, MLOps, LLM, react, python, typescript},
+    pdfcreator={},
+    pdfproducer={pdfLaTeX},
+}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\normalfont\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+\begin{document}
+\include{custom-commands}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\input{src/heading}
+
+%-----------EDUCATION-----------%
+\input{src/full/education}
+
+%-----------WORK EXPERIENCES-----------%
+\input{src/full/work-experience}
+
+%-----------PROJECTS & LEADERSHIP EXPERIENCES-----------%
+\input{src/full/projects-leadership}
+
+%-----------ACHIEVEMENTS & CERTIFICATES-----------%
+\input{src/full/achievements}
+
+%-----------SKILLS-----------%
+\input{src/full/skills}
+
+%-------------------------------------------%
+\end{document}
