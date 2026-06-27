@@ -1,4 +1,4 @@
-# Resume
+# @Raihan PK's Resume
 
 A modular LaTeX resume template with three variants: Software Engineer, AI Engineer, and Full CV. Built with a clean, ATS friendly design using only open source packages.
 
@@ -88,6 +88,10 @@ latexmk -pdf -outdir=resume -jobname=resume-swe resume-swe.tex
 3. Edit `custom-commands.tex` if you need different formatting macros.
 
 Each variant shares the same underlying commands, so any layout change applies to all three.
+
+## AI Agent Skills
+
+This repo includes a `resume-optimizer` skill for AI coding agents (OpenCode, Claude Code, Codex CLI). It provides four tools: ATS diagnostic scan, live job market gap analysis, XYZ bullet rewriting, and mock interview practice. The skill auto-loads when you mention "resume", "ATS scan", or "mock interview". See `.agents/skills/resume-optimizer/`.
 
 ## Credits
 
